@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculus Master | Trig, Derivatives & Integrals</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      opacity: 0.9;
+      margin-top: 8px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #020617;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      border-left: 6px solid #3b82f6;
+      padding-left: 12px;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #020617;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 14px;
+      text-align: center;
+      border-bottom: 1px solid #1e293b;
+    }
+    th {
+      background: #1e40af;
+    }
+    tr:hover {
+      background: #020617;
+    }
+    .rule {
+      background: #020617;
+      padding: 20px;
+      border-left: 4px solid #22c55e;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+    footer {
+      background: #020617;
+      padding: 25px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Calculus Master</h1>
+  <p>Everything you need to memorize derivatives, integrals & trig — clean and exam-ready</p>
+</header>
+
+<nav>
+  <a href="#trig">Trig Identities</a>
+  <a href="#derivatives">Derivatives</a>
+  <a href="#integrals">Integrals</a>
+  <a href="#rules">Memory Rules</a>
+</nav>
+
+<section id="trig">
+  <h2>Core Trigonometric Identities</h2>
+  <table>
+    <tr><th>Identity</th><th>Formula</th></tr>
+    <tr><td>tan x</td><td>sin x / cos x</td></tr>
+    <tr><td>cot x</td><td>cos x / sin x</td></tr>
+    <tr><td>sec x</td><td>1 / cos x</td></tr>
+    <tr><td>csc x</td><td>1 / sin x</td></tr>
+    <tr><td>sin²x + cos²x</td><td>1</td></tr>
+    <tr><td>1 + tan²x</td><td>sec²x</td></tr>
+    <tr><td>1 + cot²x</td><td>csc²x</td></tr>
+  </table>
+</section>
+
+<section id="derivatives">
+  <h2>Derivatives (d/dx)</h2>
+  <table>
+    <tr><th>Function</th><th>Derivative</th></tr>
+    <tr><td>sin x</td><td>cos x</td></tr>
+    <tr><td>cos x</td><td>−sin x</td></tr>
+    <tr><td>tan x</td><td>sec²x</td></tr>
+    <tr><td>cot x</td><td>−csc²x</td></tr>
+    <tr><td>sec x</td><td>sec x tan x</td></tr>
+    <tr><td>csc x</td><td>−csc x cot x</td></tr>
+  </table>
+</section>
+
+<section id="integrals">
+  <h2>Integrals (∫)</h2>
+  <table>
+    <tr><th>Function</th><th>Integral</th></tr>
+    <tr><td>sin x</td><td>−cos x + C</td></tr>
+    <tr><td>cos x</td><td>sin x + C</td></tr>
+    <tr><td>sec²x</td><td>tan x + C</td></tr>
+    <tr><td>csc²x</td><td>−cot x + C</td></tr>
+    <tr><td>sec x tan x</td><td>sec x + C</td></tr>
+    <tr><td>csc x cot x</td><td>−csc x + C</td></tr>
+  </table>
+</section>
+
+<section id="rules">
+  <h2>High-Speed Memory Rules</h2>
+  <div class="rule">
+    <strong>Rule 1:</strong> sin & cos swap. Cos always brings the minus.
+  </div>
+  <div class="rule">
+    <strong>Rule 2:</strong> tan & cot lead to squares (sec², csc²).
+  </div>
+  <div class="rule">
+    <strong>Rule 3:</strong> sec & csc always appear with tan or cot.
+  </div>
+  <div class="rule">
+    <strong>Rule 4:</strong> If you see a square → result is tan or cot.
+  </div>
+</section>
+
+<footer>
+  Built to be memorized. Built to pass exams.
+</footer>
+
+</body>
+</html>
